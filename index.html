@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title> Quran App</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="header">
+   <div class="container nav-container">
+      <div class="logo">Al-Quran</div>
+      <nav class="nav" id="navMenu">
+        <ul>
+            <li><a>Quran</a></li>
+            <li><a>Hadith</a></li>
+            <li><a>History</a></li>
+            <li><a>Duas</a></li>
+        </ul>
+        </nav>
+        <div class="nav-actions">
+          <input type="text" id="searchInput" placeholder="Search Surah..." />
+          <button id="themeToggle">🌙</button>
+          <div class="hamburger" id="hamburger">☰</div>
+        </div>
+   </div>
+</header>
+
+    <section class="readingSection">
+      <div class="container">
+         <h1>Read & Listen to the Holy Qur’an</h1>
+         <p>Arabic & English Translation (Muhammad Asad)</p>
+      </div>
+    </section>
+
+    <main class="main container">
+        <div id="loader" class="loader hidden"></div>
+              <!-- Display Surah -->
+        <section id="surahSection">
+            <h2>All Surahs</h2>
+            <div id="surahGrid" class="surah-grid"></div>
+        </section>
+
+              <!-- Reading section  -->
+        <section id="readingSection" class="hidden">
+            <div class="reading-header">
+                <h2 id="surahTitle"></h2>
+           <button id="backBtn">← Back</button>
+            </div>
+            <div id="ayahContainer" class="ayah-container"></div>    
+        </section>
+    </main>
+     <script src="script.js"></script>
+</html>
